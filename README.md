@@ -2,18 +2,6 @@
 
 Advanced AI-Powered Cyber Defense System
 
-https://img.shields.io/badge/License-Apache%202.0-blue.svg
-https://img.shields.io/badge/python-3.10%2B-blue
-https://img.shields.io/badge/build-passing-brightgreen
-https://img.shields.io/badge/docker-available-cyan
-https://img.shields.io/badge/kubernetes-ready-326CE5
-https://img.shields.io/badge/discord-join-7289DA
-
-https://img.shields.io/pypi/v/pentarchon-cybersecurity.svg
-https://img.shields.io/pypi/dm/pentarchon-cybersecurity
-https://img.shields.io/badge/docs-latest-brightgreen.svg
-https://img.shields.io/badge/tests-100%25%20passing-green
-https://img.shields.io/badge/coverage-98%25-green
 
 Next-Generation Cybersecurity Powered by AI & Quantum Resistance
 
@@ -508,13 +496,6 @@ Pentarchon Cybersecurity is developed by:
 
 https://api.star-history.com/svg?releases=pentarchon/cybersecurity&type=Date
 
-📊 Project Activity
-
-https://img.shields.io/github/commit-activity/m/pentarchon/cybersecurity
-https://img.shields.io/github/last-commit/pentarchon/cybersecurity
-https://img.shields.io/github/contributors/pentarchon/cybersecurity
-https://img.shields.io/github/issues/pentarchon/cybersecurity
-https://img.shields.io/github/issues-pr/pentarchon/cybersecurity
 
 ---
 
